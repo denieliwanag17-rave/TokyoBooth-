@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tokyo Education System 🇯🇵</title>
+  <link rel="stylesheet" href="style2.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Sawarabi+Mincho&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <h1>東京の教育システム</h1>
+    <p>Tokyo Education System 🇯🇵</p>
+    <img src="image/The Japanese Education System.jpg" alt="education">
+  </header>
+
+  <main class="education-grid">
+
+    <!-- Kindergarten Flip Cube -->
+    <section class="cube" onclick="this.classList.toggle('flipped')">
+      <div class="cube-inner">
+        <div class="cube-front">
+          <h2>1. Kindergarten (Optional)</h2>
+        </div>
+        <div class="cube-back">
+          <video controls width="100%" class="cube-video">
+            <source src="video/Video Project 1.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <p><strong>Ages:</strong> 3–6</p>
+          <p><strong>Called:</strong> Yōchien (幼稚園)</p>
+          <p><strong>Focus:</strong> Basic social skills, play, simple learning</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Elementary Flip Cube -->
+    <section class="cube" onclick="this.classList.toggle('flipped')">
+      <div class="cube-inner">
+        <div class="cube-front">
+          <h2>2. Elementary School 🏫</h2>
+        </div>
+        <div class="cube-back">
+          <video controls width="100%" class="cube-video">
+            <source src="video/Day in the Life of a Japanese Elementary School w Only 8 Students.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <p><strong>Ages:</strong> 6–12</p>
+          <p><strong>Duration:</strong> 6 years</p>
+          <p><strong>Called:</strong> Shōgakkō (小学校)</p>
+          <p><strong>Subjects:</strong> Japanese reading & writing, math basics, science, social studies, music, arts, PE</p>
+          <p><strong>Focus:</strong> Strong foundation + discipline</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Junior High Flip Cube -->
+    <section class="cube" onclick="this.classList.toggle('flipped')">
+      <div class="cube-inner">
+        <div class="cube-front">
+          <h2>3. Junior High School 🏫</h2>
+        </div>
+        <div class="cube-back">
+        <video controls width="100%" class="cube-video">
+            <source src="video/[vlog] A DAY IN MY LIFE (as a NORMAL japanese high school student).mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <p><strong>Ages:</strong> 12–15</p>
+          <p><strong>Duration:</strong> 3 years</p>
+          <p><strong>Called:</strong> Chūgakkō (中学校)</p>
+          <p><strong>Subjects:</strong> Advanced math & science, English language, history & geography, club activities</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Senior High Flip Cube -->
+    <section class="cube" onclick="this.classList.toggle('flipped')">
+      <div class="cube-inner">
+        <div class="cube-front">
+          <h2>4. Senior High School 🎓</h2>
+        </div>
+        <div class="cube-back">
+         <video controls width="100%" class="cube-video">
+            <source src="video/[VLOG] Day In The Life In Japanese High School 🇯🇵 (Exchange Student).mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <p><strong>Ages:</strong> 15–18</p>
+          <p><strong>Duration:</strong> 3 years</p>
+          <p><strong>Called:</strong> Kōkō (高校)</p>
+          <p><strong>Subjects:</strong> Specialized subjects, preparation for university or work</p>
+          <p><strong>Note:</strong> Entrance exams are very important.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- University Flip Cube -->
+    <section class="cube" onclick="this.classList.toggle('flipped')">
+      <div class="cube-inner">
+        <div class="cube-front">
+          <h2>After High School 🎓</h2>
+        </div>
+        <div class="cube-back">
+            <video controls width="100%" class="cube-video">
+            <source src="video/Day in the Life of a Typical Japanese University Student.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <p><strong>University:</strong> 4 years or more (optional)</p>
+          <p><strong>Vocational Schools:</strong> For skills and jobs</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer with Back to Home -->
+  <footer>
+    <button onclick="location.href='index.html'">⬅ Back to Home</button>
+  </footer>
+
+</body>
+</html>

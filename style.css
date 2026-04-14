@@ -1,0 +1,89 @@
+body {
+  font-family: 'Sawarabi Mincho', 'Noto Serif JP', serif;
+  margin: 0;
+  background: #faf8f5;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: #e6d5c3;
+  text-align: center;
+  padding: 40px 20px;
+}
+header h1 {
+  font-size: 2.5em;
+  margin: 0;
+}
+header p {
+  font-size: 1.2em;
+  font-style: italic;
+}
+.header-img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-top: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Booth grid */
+.booth-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  padding: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Cube panels */
+.cube {
+  border: 2px solid #ccc;       /* adds visible lines around each cube */
+  border-radius: 8px;           /* optional: rounded corners */
+  padding: 16px;
+  margin: 12px;
+  background-color: #fff;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.cube:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  border-color: #333; 
+          }          /* border darkens on hover */
+.cube h2 {
+  color: #8b0000;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 8px;
+}
+.cube p, .cube ul {
+  font-size: 1.05em;
+  line-height: 1.6;
+}
+
+/* Cube images */
+.cube-img {
+  width: 100%;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 15px 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: opacity 0.8s ease;
+}
+.cube:hover .cube-img {
+  opacity: 0.85;
+}
+
+/* Footer */
+footer {
+  background: #8b0000;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  font-style: italic;
+}
